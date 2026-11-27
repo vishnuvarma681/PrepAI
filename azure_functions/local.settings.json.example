@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FIREBASE_PROJECT_ID": "prepai-a367e",
+    "FOUNDRY_PROJECT_ENDPOINT": "https://bhagyashrees100224-8281-resource.services.ai.azure.com/api/projects/bhagyashrees100224-8281",
+    "FOUNDRY_MODEL_DEPLOYMENT": "gpt-5.4-pro-1",
+    "AGENT_ATS_NAME": "prepai-ats",
+    "AGENT_RESUME_NAME": "prepai-resume"
+  },
+  "Host": { "CORS": "*" }
+}
